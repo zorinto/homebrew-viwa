@@ -2,8 +2,8 @@
 class Viwa < Formula
   desc "Read, reply to and manage WhatsApp Desktop chats from the Mac terminal"
   homepage "https://www.npmjs.com/package/@zorinto/viwa"
-  url "https://registry.npmjs.org/@zorinto/viwa/-/viwa-0.5.9.tgz"
-  sha256 "dd75e7a6c9272b8f60b3c39308d7a97d58475aadd1eaabb2e2e79b2b4e19407e"
+  url "https://registry.npmjs.org/@zorinto/viwa/-/viwa-0.5.10.tgz"
+  sha256 "80688ea1b06c963c23d6dc1062ae28155f275f7f780d1af3a26fb42aaddd0ec0"
   license :cannot_represent
 
   depends_on arch: :arm64
